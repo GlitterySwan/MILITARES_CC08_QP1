@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: underline;
+    font-size: 2em;
+    color: #333;
+}
+header{
+    height: 10vh;
+    border: 1px solid black;
+}
+
+nav{
+    margin-top: 5px;
+    height: 5vh;
+    border: 1px solid black;
+}
+article{
+    display: inline-block;
+    margin-top: 5px;
+    height: 50vh;
+    width: 84vw;
+    border: 1px solid black;
+}
+aside{
+    display: inline-block;
+    margin-top: 5px;
+    height: 50vh;
+    width: 15.3vw;
+    border: 1px solid black;
+}
+
+section{
+    display: inline-block;
+    margin-top: 5px;
+    height: 10vh;
+    width: 49.7vw;
+    border: 1px solid black;
+}
+
+footer{
+    margin-top: 5px;
+    height: 10vh;
+    border: 1px solid black;
+}
+
+@media screen and (max-width: 768px) {
+    h1{
+        color: white;
+        transform: translateX(35%)
+    }
+    article, aside, section {
+        background-color: rgba(153, 0, 255, 0.719);
+        background-color: rgba(0, 0, 0, 0.849);
+        /*background-color: rgba(194, 127, 240, 0.719);*/
+        border-color: white;
+        color: white;
+        width: 100vw;
+        height: 20vh;
+        display: block;
+    }
+    header, nav, footer {
+        background-color: rgba(255, 0, 149, 0.623);
+        background-color: rgb(0, 0, 0);
+        /*background-color: rgba(248, 57, 168, 0.623);*/
+        border-color: white;
+        color: white;
+        width: 100vw;
+        height: auto;
+        display: block;
+    }
+    
+}
